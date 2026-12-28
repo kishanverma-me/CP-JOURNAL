@@ -1,0 +1,2147 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeNinjaFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Program used to build from build.ninja files."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ninja-build"
+      - "ninja"
+      - "samu"
+    candidate_directories:
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/mingw32/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Windows/SysWOW64/ninja-build.com"
+      - "C:/Windows/SysWOW64/ninja-build.exe"
+      - "C:/Windows/SysWOW64/ninja-build"
+      - "C:/Windows/SysWOW64/ninja.com"
+      - "C:/Windows/SysWOW64/ninja.exe"
+      - "C:/Windows/SysWOW64/ninja"
+      - "C:/Windows/SysWOW64/samu.com"
+      - "C:/Windows/SysWOW64/samu.exe"
+      - "C:/Windows/SysWOW64/samu"
+      - "C:/Windows/ninja-build.com"
+      - "C:/Windows/ninja-build.exe"
+      - "C:/Windows/ninja-build"
+      - "C:/Windows/ninja.com"
+      - "C:/Windows/ninja.exe"
+      - "C:/Windows/ninja"
+      - "C:/Windows/samu.com"
+      - "C:/Windows/samu.exe"
+      - "C:/Windows/samu"
+      - "C:/Windows/SysWOW64/wbem/ninja-build.com"
+      - "C:/Windows/SysWOW64/wbem/ninja-build.exe"
+      - "C:/Windows/SysWOW64/wbem/ninja-build"
+      - "C:/Windows/SysWOW64/wbem/ninja.com"
+      - "C:/Windows/SysWOW64/wbem/ninja.exe"
+      - "C:/Windows/SysWOW64/wbem/ninja"
+      - "C:/Windows/SysWOW64/wbem/samu.com"
+      - "C:/Windows/SysWOW64/wbem/samu.exe"
+      - "C:/Windows/SysWOW64/wbem/samu"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/ninja-build.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/ninja-build.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/ninja-build"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/ninja.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/ninja.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/ninja"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/samu.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/samu.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/samu"
+      - "C:/Windows/SysWOW64/OpenSSH/ninja-build.com"
+      - "C:/Windows/SysWOW64/OpenSSH/ninja-build.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/ninja-build"
+      - "C:/Windows/SysWOW64/OpenSSH/ninja.com"
+      - "C:/Windows/SysWOW64/OpenSSH/ninja.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/ninja"
+      - "C:/Windows/SysWOW64/OpenSSH/samu.com"
+      - "C:/Windows/SysWOW64/OpenSSH/samu.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/samu"
+      - "C:/mingw32/bin/ninja-build.com"
+      - "C:/mingw32/bin/ninja-build.exe"
+      - "C:/mingw32/bin/ninja-build"
+      - "C:/mingw32/bin/ninja.com"
+    found: "C:/mingw32/bin/ninja.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompiler.cmake:63 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "g++"
+      - "cl"
+      - "bcc"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/mingw32/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Windows/SysWOW64/c++.com"
+      - "C:/Windows/SysWOW64/c++.exe"
+      - "C:/Windows/SysWOW64/c++"
+      - "C:/Windows/SysWOW64/g++.com"
+      - "C:/Windows/SysWOW64/g++.exe"
+      - "C:/Windows/SysWOW64/g++"
+      - "C:/Windows/SysWOW64/cl.com"
+      - "C:/Windows/SysWOW64/cl.exe"
+      - "C:/Windows/SysWOW64/cl"
+      - "C:/Windows/SysWOW64/bcc.com"
+      - "C:/Windows/SysWOW64/bcc.exe"
+      - "C:/Windows/SysWOW64/bcc"
+      - "C:/Windows/SysWOW64/icx.com"
+      - "C:/Windows/SysWOW64/icx.exe"
+      - "C:/Windows/SysWOW64/icx"
+      - "C:/Windows/SysWOW64/clang++.com"
+      - "C:/Windows/SysWOW64/clang++.exe"
+      - "C:/Windows/SysWOW64/clang++"
+      - "C:/Windows/c++.com"
+      - "C:/Windows/c++.exe"
+      - "C:/Windows/c++"
+      - "C:/Windows/g++.com"
+      - "C:/Windows/g++.exe"
+      - "C:/Windows/g++"
+      - "C:/Windows/cl.com"
+      - "C:/Windows/cl.exe"
+      - "C:/Windows/cl"
+      - "C:/Windows/bcc.com"
+      - "C:/Windows/bcc.exe"
+      - "C:/Windows/bcc"
+      - "C:/Windows/icx.com"
+      - "C:/Windows/icx.exe"
+      - "C:/Windows/icx"
+      - "C:/Windows/clang++.com"
+      - "C:/Windows/clang++.exe"
+      - "C:/Windows/clang++"
+      - "C:/Windows/SysWOW64/wbem/c++.com"
+      - "C:/Windows/SysWOW64/wbem/c++.exe"
+      - "C:/Windows/SysWOW64/wbem/c++"
+      - "C:/Windows/SysWOW64/wbem/g++.com"
+      - "C:/Windows/SysWOW64/wbem/g++.exe"
+      - "C:/Windows/SysWOW64/wbem/g++"
+      - "C:/Windows/SysWOW64/wbem/cl.com"
+      - "C:/Windows/SysWOW64/wbem/cl.exe"
+      - "C:/Windows/SysWOW64/wbem/cl"
+      - "C:/Windows/SysWOW64/wbem/bcc.com"
+      - "C:/Windows/SysWOW64/wbem/bcc.exe"
+      - "C:/Windows/SysWOW64/wbem/bcc"
+      - "C:/Windows/SysWOW64/wbem/icx.com"
+      - "C:/Windows/SysWOW64/wbem/icx.exe"
+      - "C:/Windows/SysWOW64/wbem/icx"
+      - "C:/Windows/SysWOW64/wbem/clang++.com"
+      - "C:/Windows/SysWOW64/wbem/clang++.exe"
+      - "C:/Windows/SysWOW64/wbem/clang++"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/c++.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/c++.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/c++"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/g++.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/g++.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/g++"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/cl.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/cl.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/cl"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/bcc.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/bcc.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/bcc"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/icx.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/icx.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/icx"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/clang++.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/clang++.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/clang++"
+      - "C:/Windows/SysWOW64/OpenSSH/c++.com"
+      - "C:/Windows/SysWOW64/OpenSSH/c++.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/c++"
+      - "C:/Windows/SysWOW64/OpenSSH/g++.com"
+      - "C:/Windows/SysWOW64/OpenSSH/g++.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/g++"
+      - "C:/Windows/SysWOW64/OpenSSH/cl.com"
+      - "C:/Windows/SysWOW64/OpenSSH/cl.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/cl"
+      - "C:/Windows/SysWOW64/OpenSSH/bcc.com"
+      - "C:/Windows/SysWOW64/OpenSSH/bcc.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/bcc"
+      - "C:/Windows/SysWOW64/OpenSSH/icx.com"
+      - "C:/Windows/SysWOW64/OpenSSH/icx.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/icx"
+      - "C:/Windows/SysWOW64/OpenSSH/clang++.com"
+      - "C:/Windows/SysWOW64/OpenSSH/clang++.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/clang++"
+      - "C:/mingw32/bin/c++.com"
+    found: "C:/mingw32/bin/c++.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/mingw32/share/cmake-4.4/Modules/"
+    found: "C:/mingw32/share/cmake-4.4/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: C:/mingw32/bin/c++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
+      
+      The CXX compiler identification is GNU, found in:
+        C:/Users/sacre/Documents/Projects/CP Journal/build/CMakeFiles/4.4.4/CompilerIdCXX/a.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/ar.com"
+    found: "C:/mingw32/bin/ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/ranlib.com"
+    found: "C:/mingw32/bin/ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/strip.com"
+    found: "C:/mingw32/bin/strip.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/ld.com"
+    found: "C:/mingw32/bin/ld.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/nm.com"
+    found: "C:/mingw32/bin/nm.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/objdump.com"
+    found: "C:/mingw32/bin/objdump.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/objcopy.com"
+    found: "C:/mingw32/bin/objcopy.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/readelf.com"
+    found: "C:/mingw32/bin/readelf.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/dlltool.com"
+    found: "C:/mingw32/bin/dlltool.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/addr2line.com"
+    found: "C:/mingw32/bin/addr2line.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/tapi.com"
+      - "C:/mingw32/bin/tapi.exe"
+      - "C:/mingw32/bin/tapi"
+      - "C:/Windows/SysWOW64/tapi.com"
+      - "C:/Windows/SysWOW64/tapi.exe"
+      - "C:/Windows/SysWOW64/tapi"
+      - "C:/Windows/tapi.com"
+      - "C:/Windows/tapi.exe"
+      - "C:/Windows/tapi"
+      - "C:/Windows/SysWOW64/wbem/tapi.com"
+      - "C:/Windows/SysWOW64/wbem/tapi.exe"
+      - "C:/Windows/SysWOW64/wbem/tapi"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/tapi.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/tapi.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/tapi"
+      - "C:/Windows/SysWOW64/OpenSSH/tapi.com"
+      - "C:/Windows/SysWOW64/OpenSSH/tapi.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/tapi"
+      - "C:/Program Files/Git/cmd/tapi.com"
+      - "C:/Program Files/Git/cmd/tapi.exe"
+      - "C:/Program Files/Git/cmd/tapi"
+      - "C:/Program Files/Git/bin/tapi.com"
+      - "C:/Program Files/Git/bin/tapi.exe"
+      - "C:/Program Files/Git/bin/tapi"
+      - "C:/Program Files/Vim/vim92/tapi.com"
+      - "C:/Program Files/Vim/vim92/tapi.exe"
+      - "C:/Program Files/Vim/vim92/tapi"
+      - "C:/Program Files/nodejs/tapi.com"
+      - "C:/Program Files/nodejs/tapi.exe"
+      - "C:/Program Files/nodejs/tapi"
+      - "C:/Users/sacre/venv/Scripts/tapi.com"
+      - "C:/Users/sacre/venv/Scripts/tapi.exe"
+      - "C:/Users/sacre/venv/Scripts/tapi"
+      - "C:/Users/sacre/.local/bin/tapi.com"
+      - "C:/Users/sacre/.local/bin/tapi.exe"
+      - "C:/Users/sacre/.local/bin/tapi"
+      - "C:/Program Files/CMake/bin/tapi.com"
+      - "C:/Program Files/CMake/bin/tapi.exe"
+      - "C:/Program Files/CMake/bin/tapi"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/tapi.com"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/tapi.exe"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/tapi"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/tapi.com"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/tapi.exe"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/tapi"
+      - "C:/Users/sacre/AppData/Local/agy/bin/tapi.com"
+      - "C:/Users/sacre/AppData/Local/agy/bin/tapi.exe"
+      - "C:/Users/sacre/AppData/Local/agy/bin/tapi"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/tapi.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/tapi.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/tapi"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/tapi.com"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/tapi.exe"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/tapi"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/tapi.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/tapi.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/tapi"
+      - "C:/Users/sacre/AppData/Local/Python/bin/tapi.com"
+      - "C:/Users/sacre/AppData/Local/Python/bin/tapi.exe"
+      - "C:/Users/sacre/AppData/Local/Python/bin/tapi"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/tapi.com"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/tapi.exe"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/tapi"
+      - "C:/Users/sacre/AppData/Roaming/npm/tapi.com"
+      - "C:/Users/sacre/AppData/Roaming/npm/tapi.exe"
+      - "C:/Users/sacre/AppData/Roaming/npm/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-16.2"
+      - "gcc-ar-16"
+      - "gcc-ar16"
+      - "gcc-ar"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/gcc-ar-16.2.com"
+      - "C:/mingw32/bin/gcc-ar-16.2.exe"
+      - "C:/mingw32/bin/gcc-ar-16.2"
+      - "C:/Windows/SysWOW64/gcc-ar-16.2.com"
+      - "C:/Windows/SysWOW64/gcc-ar-16.2.exe"
+      - "C:/Windows/SysWOW64/gcc-ar-16.2"
+      - "C:/Windows/gcc-ar-16.2.com"
+      - "C:/Windows/gcc-ar-16.2.exe"
+      - "C:/Windows/gcc-ar-16.2"
+      - "C:/Windows/SysWOW64/wbem/gcc-ar-16.2.com"
+      - "C:/Windows/SysWOW64/wbem/gcc-ar-16.2.exe"
+      - "C:/Windows/SysWOW64/wbem/gcc-ar-16.2"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ar-16.2.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ar-16.2.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ar-16.2"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ar-16.2.com"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ar-16.2.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ar-16.2"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.2.com"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.2.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.2"
+      - "C:/Program Files/Git/bin/gcc-ar-16.2.com"
+      - "C:/Program Files/Git/bin/gcc-ar-16.2.exe"
+      - "C:/Program Files/Git/bin/gcc-ar-16.2"
+      - "C:/Program Files/Vim/vim92/gcc-ar-16.2.com"
+      - "C:/Program Files/Vim/vim92/gcc-ar-16.2.exe"
+      - "C:/Program Files/Vim/vim92/gcc-ar-16.2"
+      - "C:/Program Files/nodejs/gcc-ar-16.2.com"
+      - "C:/Program Files/nodejs/gcc-ar-16.2.exe"
+      - "C:/Program Files/nodejs/gcc-ar-16.2"
+      - "C:/Users/sacre/venv/Scripts/gcc-ar-16.2.com"
+      - "C:/Users/sacre/venv/Scripts/gcc-ar-16.2.exe"
+      - "C:/Users/sacre/venv/Scripts/gcc-ar-16.2"
+      - "C:/Users/sacre/.local/bin/gcc-ar-16.2.com"
+      - "C:/Users/sacre/.local/bin/gcc-ar-16.2.exe"
+      - "C:/Users/sacre/.local/bin/gcc-ar-16.2"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.2.com"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.2.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.2"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ar-16.2.com"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ar-16.2.exe"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ar-16.2"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2.com"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2.exe"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ar-16.2.com"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ar-16.2.exe"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ar-16.2"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ar-16.2.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ar-16.2.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ar-16.2"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2.com"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2.exe"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.2.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.2.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.2"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ar-16.2.com"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ar-16.2.exe"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ar-16.2"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ar-16.2.com"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ar-16.2.exe"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ar-16.2"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ar-16.2.com"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ar-16.2.exe"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ar-16.2"
+      - "C:/mingw32/bin/gcc-ar-16.com"
+      - "C:/mingw32/bin/gcc-ar-16.exe"
+      - "C:/mingw32/bin/gcc-ar-16"
+      - "C:/Windows/SysWOW64/gcc-ar-16.com"
+      - "C:/Windows/SysWOW64/gcc-ar-16.exe"
+      - "C:/Windows/SysWOW64/gcc-ar-16"
+      - "C:/Windows/gcc-ar-16.com"
+      - "C:/Windows/gcc-ar-16.exe"
+      - "C:/Windows/gcc-ar-16"
+      - "C:/Windows/SysWOW64/wbem/gcc-ar-16.com"
+      - "C:/Windows/SysWOW64/wbem/gcc-ar-16.exe"
+      - "C:/Windows/SysWOW64/wbem/gcc-ar-16"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ar-16.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ar-16.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ar-16"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ar-16.com"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ar-16.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ar-16"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.com"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar-16"
+      - "C:/Program Files/Git/bin/gcc-ar-16.com"
+      - "C:/Program Files/Git/bin/gcc-ar-16.exe"
+      - "C:/Program Files/Git/bin/gcc-ar-16"
+      - "C:/Program Files/Vim/vim92/gcc-ar-16.com"
+      - "C:/Program Files/Vim/vim92/gcc-ar-16.exe"
+      - "C:/Program Files/Vim/vim92/gcc-ar-16"
+      - "C:/Program Files/nodejs/gcc-ar-16.com"
+      - "C:/Program Files/nodejs/gcc-ar-16.exe"
+      - "C:/Program Files/nodejs/gcc-ar-16"
+      - "C:/Users/sacre/venv/Scripts/gcc-ar-16.com"
+      - "C:/Users/sacre/venv/Scripts/gcc-ar-16.exe"
+      - "C:/Users/sacre/venv/Scripts/gcc-ar-16"
+      - "C:/Users/sacre/.local/bin/gcc-ar-16.com"
+      - "C:/Users/sacre/.local/bin/gcc-ar-16.exe"
+      - "C:/Users/sacre/.local/bin/gcc-ar-16"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.com"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar-16"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ar-16.com"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ar-16.exe"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ar-16"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.com"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.exe"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ar-16"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ar-16.com"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ar-16.exe"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ar-16"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ar-16.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ar-16.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ar-16"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.com"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.exe"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ar-16"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ar-16.com"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ar-16.exe"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ar-16"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ar-16.com"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ar-16.exe"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ar-16"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ar-16.com"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ar-16.exe"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ar-16"
+      - "C:/mingw32/bin/gcc-ar16.com"
+      - "C:/mingw32/bin/gcc-ar16.exe"
+      - "C:/mingw32/bin/gcc-ar16"
+      - "C:/Windows/SysWOW64/gcc-ar16.com"
+      - "C:/Windows/SysWOW64/gcc-ar16.exe"
+      - "C:/Windows/SysWOW64/gcc-ar16"
+      - "C:/Windows/gcc-ar16.com"
+      - "C:/Windows/gcc-ar16.exe"
+      - "C:/Windows/gcc-ar16"
+      - "C:/Windows/SysWOW64/wbem/gcc-ar16.com"
+      - "C:/Windows/SysWOW64/wbem/gcc-ar16.exe"
+      - "C:/Windows/SysWOW64/wbem/gcc-ar16"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ar16.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ar16.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ar16"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ar16.com"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ar16.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ar16"
+      - "C:/Program Files/Git/cmd/gcc-ar16.com"
+      - "C:/Program Files/Git/cmd/gcc-ar16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar16"
+      - "C:/Program Files/Git/bin/gcc-ar16.com"
+      - "C:/Program Files/Git/bin/gcc-ar16.exe"
+      - "C:/Program Files/Git/bin/gcc-ar16"
+      - "C:/Program Files/Vim/vim92/gcc-ar16.com"
+      - "C:/Program Files/Vim/vim92/gcc-ar16.exe"
+      - "C:/Program Files/Vim/vim92/gcc-ar16"
+      - "C:/Program Files/nodejs/gcc-ar16.com"
+      - "C:/Program Files/nodejs/gcc-ar16.exe"
+      - "C:/Program Files/nodejs/gcc-ar16"
+      - "C:/Users/sacre/venv/Scripts/gcc-ar16.com"
+      - "C:/Users/sacre/venv/Scripts/gcc-ar16.exe"
+      - "C:/Users/sacre/venv/Scripts/gcc-ar16"
+      - "C:/Users/sacre/.local/bin/gcc-ar16.com"
+      - "C:/Users/sacre/.local/bin/gcc-ar16.exe"
+      - "C:/Users/sacre/.local/bin/gcc-ar16"
+      - "C:/Program Files/CMake/bin/gcc-ar16.com"
+      - "C:/Program Files/CMake/bin/gcc-ar16.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar16"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ar16.com"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ar16.exe"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ar16"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ar16.com"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ar16.exe"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ar16"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ar16.com"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ar16.exe"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ar16"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ar16.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ar16.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ar16"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ar16.com"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ar16.exe"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ar16"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ar16.com"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ar16.exe"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ar16"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ar16.com"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ar16.exe"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ar16"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ar16.com"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ar16.exe"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ar16"
+      - "C:/mingw32/bin/gcc-ar.com"
+    found: "C:/mingw32/bin/gcc-ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-16.2"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "C:/mingw32/bin/"
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/mingw32/bin/gcc-ranlib-16.2.com"
+      - "C:/mingw32/bin/gcc-ranlib-16.2.exe"
+      - "C:/mingw32/bin/gcc-ranlib-16.2"
+      - "C:/Windows/SysWOW64/gcc-ranlib-16.2.com"
+      - "C:/Windows/SysWOW64/gcc-ranlib-16.2.exe"
+      - "C:/Windows/SysWOW64/gcc-ranlib-16.2"
+      - "C:/Windows/gcc-ranlib-16.2.com"
+      - "C:/Windows/gcc-ranlib-16.2.exe"
+      - "C:/Windows/gcc-ranlib-16.2"
+      - "C:/Windows/SysWOW64/wbem/gcc-ranlib-16.2.com"
+      - "C:/Windows/SysWOW64/wbem/gcc-ranlib-16.2.exe"
+      - "C:/Windows/SysWOW64/wbem/gcc-ranlib-16.2"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ranlib-16.2.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ranlib-16.2.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ranlib-16.2"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ranlib-16.2.com"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ranlib-16.2.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ranlib-16.2"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.2.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.2"
+      - "C:/Program Files/Git/bin/gcc-ranlib-16.2.com"
+      - "C:/Program Files/Git/bin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/Git/bin/gcc-ranlib-16.2"
+      - "C:/Program Files/Vim/vim92/gcc-ranlib-16.2.com"
+      - "C:/Program Files/Vim/vim92/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/Vim/vim92/gcc-ranlib-16.2"
+      - "C:/Program Files/nodejs/gcc-ranlib-16.2.com"
+      - "C:/Program Files/nodejs/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/nodejs/gcc-ranlib-16.2"
+      - "C:/Users/sacre/venv/Scripts/gcc-ranlib-16.2.com"
+      - "C:/Users/sacre/venv/Scripts/gcc-ranlib-16.2.exe"
+      - "C:/Users/sacre/venv/Scripts/gcc-ranlib-16.2"
+      - "C:/Users/sacre/.local/bin/gcc-ranlib-16.2.com"
+      - "C:/Users/sacre/.local/bin/gcc-ranlib-16.2.exe"
+      - "C:/Users/sacre/.local/bin/gcc-ranlib-16.2"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.2.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.2"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib-16.2.com"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib-16.2.exe"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib-16.2"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2.com"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2.exe"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ranlib-16.2.com"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ranlib-16.2.exe"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ranlib-16.2"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.2.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.2.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.2"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2.com"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2.exe"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.2.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.2.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.2"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ranlib-16.2.com"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ranlib-16.2.exe"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ranlib-16.2"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ranlib-16.2.com"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ranlib-16.2.exe"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ranlib-16.2"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ranlib-16.2.com"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ranlib-16.2.exe"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ranlib-16.2"
+      - "C:/mingw32/bin/gcc-ranlib-16.com"
+      - "C:/mingw32/bin/gcc-ranlib-16.exe"
+      - "C:/mingw32/bin/gcc-ranlib-16"
+      - "C:/Windows/SysWOW64/gcc-ranlib-16.com"
+      - "C:/Windows/SysWOW64/gcc-ranlib-16.exe"
+      - "C:/Windows/SysWOW64/gcc-ranlib-16"
+      - "C:/Windows/gcc-ranlib-16.com"
+      - "C:/Windows/gcc-ranlib-16.exe"
+      - "C:/Windows/gcc-ranlib-16"
+      - "C:/Windows/SysWOW64/wbem/gcc-ranlib-16.com"
+      - "C:/Windows/SysWOW64/wbem/gcc-ranlib-16.exe"
+      - "C:/Windows/SysWOW64/wbem/gcc-ranlib-16"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ranlib-16.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ranlib-16.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ranlib-16"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ranlib-16.com"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ranlib-16.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ranlib-16"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16"
+      - "C:/Program Files/Git/bin/gcc-ranlib-16.com"
+      - "C:/Program Files/Git/bin/gcc-ranlib-16.exe"
+      - "C:/Program Files/Git/bin/gcc-ranlib-16"
+      - "C:/Program Files/Vim/vim92/gcc-ranlib-16.com"
+      - "C:/Program Files/Vim/vim92/gcc-ranlib-16.exe"
+      - "C:/Program Files/Vim/vim92/gcc-ranlib-16"
+      - "C:/Program Files/nodejs/gcc-ranlib-16.com"
+      - "C:/Program Files/nodejs/gcc-ranlib-16.exe"
+      - "C:/Program Files/nodejs/gcc-ranlib-16"
+      - "C:/Users/sacre/venv/Scripts/gcc-ranlib-16.com"
+      - "C:/Users/sacre/venv/Scripts/gcc-ranlib-16.exe"
+      - "C:/Users/sacre/venv/Scripts/gcc-ranlib-16"
+      - "C:/Users/sacre/.local/bin/gcc-ranlib-16.com"
+      - "C:/Users/sacre/.local/bin/gcc-ranlib-16.exe"
+      - "C:/Users/sacre/.local/bin/gcc-ranlib-16"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib-16.com"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib-16.exe"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib-16"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.com"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.exe"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ranlib-16.com"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ranlib-16.exe"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ranlib-16"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.com"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.exe"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ranlib-16.com"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ranlib-16.exe"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ranlib-16"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ranlib-16.com"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ranlib-16.exe"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ranlib-16"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ranlib-16.com"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ranlib-16.exe"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ranlib-16"
+      - "C:/mingw32/bin/gcc-ranlib16.com"
+      - "C:/mingw32/bin/gcc-ranlib16.exe"
+      - "C:/mingw32/bin/gcc-ranlib16"
+      - "C:/Windows/SysWOW64/gcc-ranlib16.com"
+      - "C:/Windows/SysWOW64/gcc-ranlib16.exe"
+      - "C:/Windows/SysWOW64/gcc-ranlib16"
+      - "C:/Windows/gcc-ranlib16.com"
+      - "C:/Windows/gcc-ranlib16.exe"
+      - "C:/Windows/gcc-ranlib16"
+      - "C:/Windows/SysWOW64/wbem/gcc-ranlib16.com"
+      - "C:/Windows/SysWOW64/wbem/gcc-ranlib16.exe"
+      - "C:/Windows/SysWOW64/wbem/gcc-ranlib16"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ranlib16.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ranlib16.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/gcc-ranlib16"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ranlib16.com"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ranlib16.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/gcc-ranlib16"
+      - "C:/Program Files/Git/cmd/gcc-ranlib16.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib16"
+      - "C:/Program Files/Git/bin/gcc-ranlib16.com"
+      - "C:/Program Files/Git/bin/gcc-ranlib16.exe"
+      - "C:/Program Files/Git/bin/gcc-ranlib16"
+      - "C:/Program Files/Vim/vim92/gcc-ranlib16.com"
+      - "C:/Program Files/Vim/vim92/gcc-ranlib16.exe"
+      - "C:/Program Files/Vim/vim92/gcc-ranlib16"
+      - "C:/Program Files/nodejs/gcc-ranlib16.com"
+      - "C:/Program Files/nodejs/gcc-ranlib16.exe"
+      - "C:/Program Files/nodejs/gcc-ranlib16"
+      - "C:/Users/sacre/venv/Scripts/gcc-ranlib16.com"
+      - "C:/Users/sacre/venv/Scripts/gcc-ranlib16.exe"
+      - "C:/Users/sacre/venv/Scripts/gcc-ranlib16"
+      - "C:/Users/sacre/.local/bin/gcc-ranlib16.com"
+      - "C:/Users/sacre/.local/bin/gcc-ranlib16.exe"
+      - "C:/Users/sacre/.local/bin/gcc-ranlib16"
+      - "C:/Program Files/CMake/bin/gcc-ranlib16.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib16.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib16"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib16.com"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib16.exe"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/gcc-ranlib16"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16.com"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16.exe"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ranlib16.com"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ranlib16.exe"
+      - "C:/Users/sacre/AppData/Local/agy/bin/gcc-ranlib16"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ranlib16.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ranlib16.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/gcc-ranlib16"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16.com"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16.exe"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16.com"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16.exe"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ranlib16.com"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ranlib16.exe"
+      - "C:/Users/sacre/AppData/Local/Python/bin/gcc-ranlib16"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ranlib16.com"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ranlib16.exe"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/gcc-ranlib16"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ranlib16.com"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ranlib16.exe"
+      - "C:/Users/sacre/AppData/Roaming/npm/gcc-ranlib16"
+      - "C:/mingw32/bin/gcc-ranlib.com"
+    found: "C:/mingw32/bin/gcc-ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/mingw32/share/cmake-4.4/Modules/Platform/Windows-GNU.cmake:167 (enable_language)"
+      - "C:/mingw32/share/cmake-4.4/Modules/Platform/Windows-GNU-CXX.cmake:2 (__windows_compiler_gnu)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "windres"
+      - "windres"
+    candidate_directories:
+      - "C:/Windows/SysWOW64/"
+      - "C:/Windows/"
+      - "C:/Windows/SysWOW64/wbem/"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/"
+      - "C:/Windows/SysWOW64/OpenSSH/"
+      - "C:/mingw32/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/bin/"
+      - "C:/Program Files/Vim/vim92/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/sacre/venv/Scripts/"
+      - "C:/Users/sacre/.local/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/sacre/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Windows/SysWOW64/config/systemprofile/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/agy/bin/"
+      - "C:/Users/sacre/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/sacre/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/sacre/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/sacre/AppData/Local/Python/bin/"
+      - "C:/Users/sacre/Documents/FLUTTER/flutter/bin/"
+      - "C:/Users/sacre/AppData/Roaming/npm/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/mingw32/bin/"
+      - "C:/mingw32/sbin/"
+      - "C:/mingw32/"
+      - "C:/Program Files (x86)/CPJournal/bin/"
+      - "C:/Program Files (x86)/CPJournal/sbin/"
+      - "C:/Program Files (x86)/CPJournal/"
+    searched_directories:
+      - "C:/Windows/SysWOW64/windres.com"
+      - "C:/Windows/SysWOW64/windres.exe"
+      - "C:/Windows/SysWOW64/windres"
+      - "C:/Windows/windres.com"
+      - "C:/Windows/windres.exe"
+      - "C:/Windows/windres"
+      - "C:/Windows/SysWOW64/wbem/windres.com"
+      - "C:/Windows/SysWOW64/wbem/windres.exe"
+      - "C:/Windows/SysWOW64/wbem/windres"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/windres.com"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/windres.exe"
+      - "C:/Windows/SysWOW64/WindowsPowerShell/v1.0/windres"
+      - "C:/Windows/SysWOW64/OpenSSH/windres.com"
+      - "C:/Windows/SysWOW64/OpenSSH/windres.exe"
+      - "C:/Windows/SysWOW64/OpenSSH/windres"
+      - "C:/mingw32/bin/windres.com"
+    found: "C:/mingw32/bin/windres.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\windows\\system32"
+        - "C:\\windows"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\mingw32\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\bin"
+        - "C:\\Program Files\\Vim\\vim92"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\sacre\\venv\\Scripts"
+        - "C:\\Users\\sacre\\.local\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\windows\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\sacre\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\sacre\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\sacre\\AppData\\Local\\Python\\bin"
+        - "C:\\Users\\sacre\\Documents\\FLUTTER\\flutter\\bin"
+        - "C:\\Users\\sacre\\AppData\\Roaming\\npm"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/CPJournal"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/mingw32"
+        - "C:/Program Files (x86)/CPJournal"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/sacre/Documents/Projects/CP Journal/build/CMakeFiles/CMakeScratch/TryCompile-beh8u1"
+      binary: "C:/Users/sacre/Documents/Projects/CP Journal/build/CMakeFiles/CMakeScratch/TryCompile-beh8u1"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/Users/sacre/Documents/Projects/CP Journal/build/CMakeFiles/CMakeScratch/TryCompile-beh8u1'
+        
+        Run Build Command(s): C:/mingw32/bin/ninja.exe -v cmTC_dc2f8
+        [1/2] C:\\mingw32\\bin\\c++.exe   -v -o CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj -c C:/mingw32/share/cmake-4.4/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=C:\\mingw32\\bin\\c++.exe
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: i686-w64-mingw32
+        Configured with: ../configure --prefix=/D/Temp/inst_gcc-16.2.0/share/gcc --build=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --with-dwarf2 --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt32 --enable-large-address-aware --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt32/include/libdl-win32  -march=pentium4 -mtune=generic -O2  -Wno-error=format' CXXFLAGS='-Wno-int-conversion -march=pentium4 -mtune=generic -O2 ' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase  -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt32/share/binutils/bin/ld.exe
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.0 (MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=pentiumpro' '-dumpdir' 'CMakeFiles/cmTC_dc2f8.dir/'
+         C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/ -D_REENTRANT C:/mingw32/share/cmake-4.4/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_dc2f8.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=pentiumpro -version -o C:\\Users\\sacre\\AppData\\Local\\Temp\\ccgZL3ym.s
+        GNU C++20 (MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3) version 16.2.0 (i686-w64-mingw32)
+        	compiled by GNU C version 16.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.28-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "C:/mingw32/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0"
+        ignoring duplicate directory "C:/mingw32/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/i686-w64-mingw32"
+        ignoring duplicate directory "C:/mingw32/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward"
+        ignoring duplicate directory "C:/mingw32/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include"
+        ignoring nonexistent directory "D:/Temp/inst_gcc-16.2.0/share/gcc/include"
+        ignoring nonexistent directory "/D/Temp/inst_gcc-16.2.0/share/gcc/include"
+        ignoring duplicate directory "C:/mingw32/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed"
+        ignoring duplicate directory "C:/mingw32/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"
+        ignoring nonexistent directory "/mingw/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0
+         C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/i686-w64-mingw32
+         C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward
+         C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include
+         C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include
+         C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed
+         C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include
+        End of search list.
+        Compiler executable checksum: f8c1513884aa9382702fa20525532f52
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=pentiumpro' '-dumpdir' 'CMakeFiles/cmTC_dc2f8.dir/'
+         C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\sacre\\AppData\\Local\\Temp\\ccgZL3ym.s
+        GNU assembler version 2.47 (i686-w64-mingw32) using BFD version (Binutils for MinGW-W64 i686, built by Brecht Sanders, r3) 2.47.20260726
+        COMPILER_PATH=C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/;C:/mingw32/bin/../libexec/gcc/;C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/bin/
+        LIBRARY_PATH=C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/;C:/mingw32/bin/../lib/gcc/;C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/;C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/;C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/;C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=pentiumpro' '-dumpdir' 'CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] C:\\windows\\system32\\cmd.exe /C "cd . && C:\\mingw32\\bin\\c++.exe  -v -Wl,-v CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_dc2f8.exe -Wl,--out-implib,libcmTC_dc2f8.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
+        Using built-in specs.
+        COLLECT_GCC=C:\\mingw32\\bin\\c++.exe
+        COLLECT_LTO_WRAPPER=C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: i686-w64-mingw32
+        Configured with: ../configure --prefix=/D/Temp/inst_gcc-16.2.0/share/gcc --build=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --with-dwarf2 --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt32 --enable-large-address-aware --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt32/include/libdl-win32  -march=pentium4 -mtune=generic -O2  -Wno-error=format' CXXFLAGS='-Wno-int-conversion -march=pentium4 -mtune=generic -O2 ' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase  -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt32/share/binutils/bin/ld.exe
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.0 (MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3) 
+        COMPILER_PATH=C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/;C:/mingw32/bin/../libexec/gcc/;C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/bin/
+        LIBRARY_PATH=C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/;C:/mingw32/bin/../lib/gcc/;C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/;C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/;C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/;C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_dc2f8.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=pentiumpro' '-dumpdir' 'cmTC_dc2f8.'
+         C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe -plugin C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\sacre\\AppData\\Local\\Temp\\ccQDEUHH.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pe -Bdynamic --large-address-aware -u ___register_frame_info -u ___deregister_frame_info -o cmTC_dc2f8.exe C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/crt2.o C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/mingw32/bin/../lib/gcc -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dc2f8.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/default-manifest.o C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o
+        collect2 version 16.2.0
+        C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/bin/ld.exe -plugin C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\sacre\\AppData\\Local\\Temp\\ccQDEUHH.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pe -Bdynamic --large-address-aware -u ___register_frame_info -u ___deregister_frame_info -o cmTC_dc2f8.exe C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/crt2.o C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/mingw32/bin/../lib/gcc -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dc2f8.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/default-manifest.o C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o
+        GNU ld (Binutils for MinGW-W64 i686, built by Brecht Sanders, r3) 2.47.20260726
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_dc2f8.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=pentiumpro' '-dumpdir' 'cmTC_dc2f8.'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0]
+          add: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/i686-w64-mingw32]
+          add: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward]
+          add: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include]
+          add: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include]
+          add: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
+          add: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include]
+        end of search list found
+        collapse include dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0] ==> [C:/mingw32/include/c++/16.2.0]
+        collapse include dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/i686-w64-mingw32] ==> [C:/mingw32/include/c++/16.2.0/i686-w64-mingw32]
+        collapse include dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward] ==> [C:/mingw32/include/c++/16.2.0/backward]
+        collapse include dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include] ==> [C:/mingw32/lib/gcc/i686-w64-mingw32/16.2.0/include]
+        collapse include dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include] ==> [C:/mingw32/include]
+        collapse include dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed] ==> [C:/mingw32/lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
+        collapse include dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include] ==> [C:/mingw32/i686-w64-mingw32/include]
+        implicit include dirs: [C:/mingw32/include/c++/16.2.0;C:/mingw32/include/c++/16.2.0/i686-w64-mingw32;C:/mingw32/include/c++/16.2.0/backward;C:/mingw32/lib/gcc/i686-w64-mingw32/16.2.0/include;C:/mingw32/include;C:/mingw32/lib/gcc/i686-w64-mingw32/16.2.0/include-fixed;C:/mingw32/i686-w64-mingw32/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: 'C:/Users/sacre/Documents/Projects/CP Journal/build/CMakeFiles/CMakeScratch/TryCompile-beh8u1']
+        ignore line: []
+        ignore line: [Run Build Command(s): C:/mingw32/bin/ninja.exe -v cmTC_dc2f8]
+        ignore line: [[1/2] C:\\mingw32\\bin\\c++.exe   -v -o CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj -c C:/mingw32/share/cmake-4.4/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=C:\\mingw32\\bin\\c++.exe]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: i686-w64-mingw32]
+        link line: [Configured with: ../configure --prefix=/D/Temp/inst_gcc-16.2.0/share/gcc --build=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --with-dwarf2 --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt32 --enable-large-address-aware --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt32/include/libdl-win32  -march=pentium4 -mtune=generic -O2  -Wno-error=format' CXXFLAGS='-Wno-int-conversion -march=pentium4 -mtune=generic -O2 ' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase  -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt32/share/binutils/bin/ld.exe] ==> linker [Configured with: ../configure --prefix=/D/Temp/inst_gcc-16.2.0/share/gcc --build=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --with-dwarf2 --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt32 --enable-large-address-aware --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt32/include/libdl-win32  -march=pentium4 -mtune=generic -O2  -Wno-error=format' CXXFLAGS='-Wno-int-conversion -march=pentium4 -mtune=generic -O2 ' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase  -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt32/share/binutils/bin/ld.exe]
+        ignore line: [Configured with: ../configure --prefix=/D/Temp/inst_gcc-16.2.0/share/gcc --build=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --with-dwarf2 --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt32 --enable-large-address-aware --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt32/include/libdl-win32  -march=pentium4 -mtune=generic -O2  -Wno-error=format' CXXFLAGS='-Wno-int-conversion -march=pentium4 -mtune=generic -O2 ' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase  -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt32/share/binutils/bin/ld.exe]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.0 (MinGW-W64 i686-ucrt-posix-dwarf  built by Brecht Sanders  r3) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=pentiumpro' '-dumpdir' 'CMakeFiles/cmTC_dc2f8.dir/']
+        ignore line: [ C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/ -D_REENTRANT C:/mingw32/share/cmake-4.4/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_dc2f8.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=pentiumpro -version -o C:\\Users\\sacre\\AppData\\Local\\Temp\\ccgZL3ym.s]
+        ignore line: [GNU C++20 (MinGW-W64 i686-ucrt-posix-dwarf  built by Brecht Sanders  r3) version 16.2.0 (i686-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 16.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.28-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "C:/mingw32/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0"]
+        ignore line: [ignoring duplicate directory "C:/mingw32/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/i686-w64-mingw32"]
+        ignore line: [ignoring duplicate directory "C:/mingw32/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward"]
+        ignore line: [ignoring duplicate directory "C:/mingw32/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include"]
+        ignore line: [ignoring nonexistent directory "D:/Temp/inst_gcc-16.2.0/share/gcc/include"]
+        ignore line: [ignoring nonexistent directory "/D/Temp/inst_gcc-16.2.0/share/gcc/include"]
+        ignore line: [ignoring duplicate directory "C:/mingw32/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed"]
+        ignore line: [ignoring duplicate directory "C:/mingw32/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"]
+        ignore line: [ignoring nonexistent directory "/mingw/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0]
+        ignore line: [ C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/i686-w64-mingw32]
+        ignore line: [ C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include/c++/16.2.0/backward]
+        ignore line: [ C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include]
+        ignore line: [ C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include]
+        ignore line: [ C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
+        ignore line: [ C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: f8c1513884aa9382702fa20525532f52]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=pentiumpro' '-dumpdir' 'CMakeFiles/cmTC_dc2f8.dir/']
+        ignore line: [ C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\sacre\\AppData\\Local\\Temp\\ccgZL3ym.s]
+        ignore line: [GNU assembler version 2.47 (i686-w64-mingw32) using BFD version (Binutils for MinGW-W64 i686  built by Brecht Sanders  r3) 2.47.20260726]
+        ignore line: [COMPILER_PATH=C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/]
+        ignore line: [C:/mingw32/bin/../libexec/gcc/]
+        ignore line: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/]
+        ignore line: [C:/mingw32/bin/../lib/gcc/]
+        ignore line: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/]
+        ignore line: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/]
+        ignore line: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=pentiumpro' '-dumpdir' 'CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] C:\\windows\\system32\\cmd.exe /C "cd . && C:\\mingw32\\bin\\c++.exe  -v -Wl -v CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_dc2f8.exe -Wl --out-implib libcmTC_dc2f8.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=C:\\mingw32\\bin\\c++.exe]
+        ignore line: [COLLECT_LTO_WRAPPER=C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: i686-w64-mingw32]
+        ignore line: [Configured with: ../configure --prefix=/D/Temp/inst_gcc-16.2.0/share/gcc --build=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --with-dwarf2 --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt32 --enable-large-address-aware --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt32/include/libdl-win32  -march=pentium4 -mtune=generic -O2  -Wno-error=format' CXXFLAGS='-Wno-int-conversion -march=pentium4 -mtune=generic -O2 ' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase  -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt32/share/binutils/bin/ld.exe]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.0 (MinGW-W64 i686-ucrt-posix-dwarf  built by Brecht Sanders  r3) ]
+        ignore line: [COMPILER_PATH=C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/]
+        ignore line: [C:/mingw32/bin/../libexec/gcc/]
+        ignore line: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/]
+        ignore line: [C:/mingw32/bin/../lib/gcc/]
+        ignore line: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/]
+        ignore line: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/]
+        ignore line: [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_dc2f8.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=pentiumpro' '-dumpdir' 'cmTC_dc2f8.']
+        link line: [ C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe -plugin C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\sacre\\AppData\\Local\\Temp\\ccQDEUHH.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pe -Bdynamic --large-address-aware -u ___register_frame_info -u ___deregister_frame_info -o cmTC_dc2f8.exe C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/crt2.o C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/mingw32/bin/../lib/gcc -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dc2f8.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/default-manifest.o C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pe]
+        link line: [ C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe -plugin C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\sacre\\AppData\\Local\\Temp\\ccQDEUHH.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pe -Bdynamic --large-address-aware -u ___register_frame_info -u ___deregister_frame_info -o cmTC_dc2f8.exe C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/crt2.o C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/mingw32/bin/../lib/gcc -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib -LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dc2f8.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/default-manifest.o C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+          arg [C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/liblto_plugin.dll] ==> ignore
+          arg [-plugin-opt=C:/mingw32/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\sacre\\AppData\\Local\\Temp\\ccQDEUHH.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-ladvapi32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lshell32] ==> ignore
+          arg [-plugin-opt=-pass-through=-luser32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-m] ==> ignore
+          arg [i386pe] ==> ignore
+          arg [-Bdynamic] ==> search dynamic
+          arg [--large-address-aware] ==> ignore
+          arg [-u] ==> ignore
+          arg [___register_frame_info] ==> ignore
+          arg [-u] ==> ignore
+          arg [___deregister_frame_info] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_dc2f8.exe] ==> ignore
+          arg [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/crt2.o] ==> obj [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/crt2.o]
+          arg [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o] ==> obj [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o]
+          arg [-LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0] ==> dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0]
+          arg [-LC:/mingw32/bin/../lib/gcc] ==> dir [C:/mingw32/bin/../lib/gcc]
+          arg [-LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib] ==> dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib]
+          arg [-LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib] ==> dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib]
+          arg [-LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib] ==> dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib]
+          arg [-LC:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..] ==> dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_dc2f8.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_dc2f8.dll.a] ==> ignore
+          arg [--major-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [--minor-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/default-manifest.o] ==> obj [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/default-manifest.o]
+          arg [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> obj [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+        linker tool for 'CXX': Configured with: ../configure --prefix=/D/Temp/inst_gcc-16.2.0/share/gcc --build=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --with-dwarf2 --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt32 --enable-large-address-aware --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt32/include/libdl-win32  -march=pentium4 -mtune=generic -O2  -Wno-error=format' CXXFLAGS='-Wno-int-conversion -march=pentium4 -mtune=generic -O2 ' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase  -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt32/share/binutils/bin/ld.exe -m;i386pe
+        remove lib [msvcrt]
+        remove lib [msvcrt]
+        collapse obj [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/crt2.o] ==> [C:/mingw32/i686-w64-mingw32/lib/crt2.o]
+        collapse obj [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o] ==> [C:/mingw32/lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o]
+        collapse obj [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib/default-manifest.o] ==> [C:/mingw32/i686-w64-mingw32/lib/default-manifest.o]
+        collapse obj [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> [C:/mingw32/lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+        collapse library dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0] ==> [C:/mingw32/lib/gcc/i686-w64-mingw32/16.2.0]
+        collapse library dir [C:/mingw32/bin/../lib/gcc] ==> [C:/mingw32/lib/gcc]
+        collapse library dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib/../lib] ==> [C:/mingw32/i686-w64-mingw32/lib]
+        collapse library dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib] ==> [C:/mingw32/lib]
+        collapse library dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/lib] ==> [C:/mingw32/i686-w64-mingw32/lib]
+        collapse library dir [C:/mingw32/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..] ==> [C:/mingw32/lib]
+        implicit libs: [stdc++;mingw32;gcc_s;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc_s;gcc;mingwex;kernel32]
+        implicit objs: [C:/mingw32/i686-w64-mingw32/lib/crt2.o;C:/mingw32/lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o;C:/mingw32/i686-w64-mingw32/lib/default-manifest.o;C:/mingw32/lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+        implicit dirs: [C:/mingw32/lib/gcc/i686-w64-mingw32/16.2.0;C:/mingw32/lib/gcc;C:/mingw32/i686-w64-mingw32/lib;C:/mingw32/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "Configured with: ../configure --prefix=/D/Temp/inst_gcc-16.2.0/share/gcc --build=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --with-dwarf2 --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt32 --enable-large-address-aware --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt32/include/libdl-win32  -march=pentium4 -mtune=generic -O2  -Wno-error=format' CXXFLAGS='-Wno-int-conversion -march=pentium4 -mtune=generic -O2 ' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase  -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt32/share/binutils/bin/ld.exe" "-v"
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "Configured with: ../configure --prefix=/D/Temp/inst_gcc-16.2.0/share/gcc --build=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --with-dwarf2 --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt32 --enable-large-address-aware --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt32/include/libdl-win32  -march=pentium4 -mtune=generic -O2  -Wno-error=format' CXXFLAGS='-Wno-int-conversion -march=pentium4 -mtune=generic -O2 ' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase  -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt32/share/binutils/bin/ld.exe" "-V"
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/mingw32/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/mingw32/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "Configured with: ../configure --prefix=/D/Temp/inst_gcc-16.2.0/share/gcc --build=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-offload-targets=nvptx-none --with-pkgversion='MinGW-W64 i686-ucrt-posix-dwarf, built by Brecht Sanders, r3' --with-tune=generic --enable-checking=release --enable-threads=posix --with-dwarf2 --disable-sjlj-exceptions --disable-libunwind-exceptions --disable-serial-configure --disable-bootstrap --enable-host-shared --enable-plugin --disable-default-ssp --disable-rpath --disable-libstdcxx-debug --disable-version-specific-runtime-libs --disable-symvers --enable-languages=c,c++,fortran,lto,objc,obj-c++ --disable-gold --disable-nls --disable-stage1-checking --disable-win32-registry --disable-multilib --enable-ld --enable-libquadmath --enable-libada --enable-libssp --enable-libstdcxx --enable-lto --enable-fully-dynamic-string --enable-libgomp --enable-graphite --enable-mingw-wildcard --enable-libstdcxx-time --enable-libstdcxx-pch --with-mpc=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-mpfr=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-gmp=/d/Prog/winlibs_staging_ucrt/custombuilt32 --with-isl=/d/Prog/winlibs_staging_ucrt/custombuilt32 --enable-large-address-aware --disable-libstdcxx-backtrace --enable-install-libiberty --enable-__cxa_atexit --without-included-gettext --with-diagnostics-color=auto --enable-clocale=generic --enable-libgdiagnostics --with-libiconv --with-system-zlib --with-build-sysroot=/D/Temp/gcc-16.2.0/build_mingw/mingw-w64 CFLAGS='-I/d/Prog/winlibs_staging_ucrt/custombuilt32/include/libdl-win32  -march=pentium4 -mtune=generic -O2  -Wno-error=format' CXXFLAGS='-Wno-int-conversion -march=pentium4 -mtune=generic -O2 ' LDFLAGS='-pthread -Wl,--no-insert-timestamp -Wl,--dynamicbase  -Wl,--nxcompat -Wl,--tsaware' LD=/d/Prog/winlibs_staging_ucrt/custombuilt32/share/binutils/bin/ld.exe" "--version"
+      
+...
