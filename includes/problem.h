@@ -4,8 +4,8 @@ using namespace std;
 
 class Problem {
     private:
-	string problem_code;
 	int rating = 0;
+	string problem_code;
 	int id;
 	int time_taken_minutes = 0;
 	vector<string> tags;
@@ -19,6 +19,12 @@ class Problem {
         this->self_solved=self;
         this->time_taken_minutes=timetaken;
         this->rating=rating;
+    }
+    int getrating(){
+        return this->rating;
+    }
+    string getid(){
+        return this->problem_code;
     }
     void setdate(string s){
         this->date=s;        
