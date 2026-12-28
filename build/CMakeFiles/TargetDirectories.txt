@@ -1,3 +1,0 @@
-C:/Users/sacre/Documents/Projects/CP Journal/build/CMakeFiles/cp_journal.dir
-C:/Users/sacre/Documents/Projects/CP Journal/build/CMakeFiles/edit_cache.dir
-C:/Users/sacre/Documents/Projects/CP Journal/build/CMakeFiles/rebuild_cache.dir
