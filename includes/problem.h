@@ -11,6 +11,7 @@ class Problem {
 	vector<string> tags;
 	bool self_solved = false;
 	string extra_notes;
+    string date;
 
     public:
     Problem(string problem_code, int rating,int timetaken,bool self) {
@@ -18,6 +19,9 @@ class Problem {
         this->self_solved=self;
         this->time_taken_minutes=timetaken;
         this->rating=rating;
+    }
+    void setdate(string s){
+        this->date=s;        
     }
     void addtag(string tag){
         this->tags.push_back(tag);
