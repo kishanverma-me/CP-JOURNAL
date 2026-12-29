@@ -1,3 +1,4 @@
+#pragma once
 #include <string>
 #include <vector>
 using namespace std; 
@@ -14,17 +15,33 @@ class Problem {
     string date;
 
     public:
+    Problem() = default;
     Problem(string problem_code, int rating,int timetaken,bool self) {
         this->problem_code=problem_code;
         this->self_solved=self;
         this->time_taken_minutes=timetaken;
         this->rating=rating;
     }
-    int getrating(){
+    int getrating() const {
         return this->rating;
     }
-    string getid(){
+    string getid() const {
         return this->problem_code;
+    }
+    int gettime() const {
+        return this->time_taken_minutes;
+    }
+    bool isselfsolved() const {
+        return this->self_solved;
+    }
+    const vector<string>& gettags() const {
+        return this->tags;
+    }
+    string getnotes() const {
+        return this->extra_notes;
+    }
+    string getdate() const {
+        return this->date;
     }
     void setdate(string s){
         this->date=s;        

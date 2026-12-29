@@ -23,8 +23,8 @@ void add(){
         }
         cout<<"Enter Notes : ";
         string notes;
-        cin.ignore();
-        getline(cin,notes); 
+        cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        getline(cin, notes);
         p.addnotes(notes);
         problemcount++;
 }
