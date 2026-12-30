@@ -11,7 +11,7 @@ using namespace std;
 class Storage {
     string filepath;
 
-    string escapeCsv(const string& s) {
+    string escapeCsv(const string& s){
         if (s.find_first_of(",\"\n\r") == string::npos) return s;
         string res = "\"";
         for (char c : s) {
@@ -94,7 +94,7 @@ public:
         if (!out.is_open()) return false;
 
         out << "problem_code,rating,time_taken,self_solved,tags,notes,date\n";
-        for (auto& entry : db.getall()) {
+        for (auto& entry : db.getall()){
             Problem& p = entry.second;
             out << escapeCsv(p.getid()) << ','
                 << p.getrating() << ','
@@ -136,10 +136,10 @@ public:
                     continue;
                 }
                 Problem p(cols[0], rating, timeTaken, selfInt == 1);
-                for (auto& tag : splitTags(cols[4])) p.addtag(tag);
+                for(auto& tag : splitTags(cols[4])) p.addtag(tag);
                 p.addnotes(cols[5]);
                 p.setdate(cols[6]);
-                if (!db.add(p)) {
+                if(!db.add(p)) {
                     cout << "Skipping duplicate/invalid row " << i + 1 << "\n";
                 }
             } catch (...) {
