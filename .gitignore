@@ -1,0 +1,15 @@
+# Build outputs
+build/
+*.exe
+*.out
+*.o
+*.obj
+
+# Personal journal data (use sample_problems.csv for examples)
+problems.csv
+
+# Editors / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

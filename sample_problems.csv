@@ -1,0 +1,6 @@
+problem_code,rating,time_taken,self_solved,tags,notes,date
+4A,800,5,1,brute_force;math,"Check w is even and strictly greater than 2 (w=2 fails).",2026-12-10
+1352C,1200,22,1,binary_search;math,"Closed form: k + (k - 1) / (n - 1).",2026-12-14
+489C,1400,48,0,dp;greedy;implementation,"Watch edge cases: m=1 s=0 gives 0 0; m>1 s=0 gives -1 -1.",2026-12-19
+455A,1500,52,0,dp,"House robber DP on frequency array; use long long for x * cnt[x].",2026-12-23
+20C,1900,75,0,graphs;shortest_paths,"Dijkstra with min-heap and parent pointers; use long long distances.",2026-12-28
