@@ -1,6 +1,6 @@
 # CP Journal
 
-A lightweight, zero-dependency **C++11 command-line journal** for tracking competitive programming problems — including ratings, solve times, tags, dates, whether you solved them independently, and personal notes.
+A lightweight, zero-dependency **C++20 command-line journal** for tracking competitive programming problems — including ratings, solve times, tags, dates, whether you solved them independently, and personal notes.
 
 Built with modular headers, STL-backed indexing, and a custom single-pass CSV parser (no `<regex>` or external libraries).
 
@@ -48,7 +48,7 @@ cd build
 
 ### Using `g++` directly
 ```bash
-g++ -std=c++11 -O2 -Iinclude src/main.cpp -o cp_journal
+g++ -std=c++20 -O2 -Iinclude src/main.cpp -o cp_journal
 ./cp_journal
 ```
 

@@ -7,4 +7,4 @@ target_include_directories(cp_journal PRIVATE
     "${CMAKE_CURRENT_SOURCE_DIR}/include"
 )
 
-target_compile_features(cp_journal PRIVATE cxx_std_11)
+target_compile_features(cp_journal PRIVATE cxx_std_20)
